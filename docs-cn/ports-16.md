@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-15.md)　·　[下一页](ports-17.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LatentReceiver`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["LatentReceiver"]
-    A["latent · COMBO<br/>link_id · INT<br/>trigger_always · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LatentReceiver · 接线图](art/node-151.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `LatentSender`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["LatentSender"]
-    A["samples · LATENT<br/>filename_prefix · STRING<br/>link_id · INT<br/>preview_method · COMBO"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LatentSender · 接线图](art/node-152.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `ImpactListBridge`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["List Bridge"]
-    A["list_input · *"] -->|必填| N
-    N -->|输出| Z["list_output · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![List Bridge · 接线图](art/node-153.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,15 +66,7 @@ flowchart LR
 
 工作流标识 `ImpactMakeImageBatch`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Make Image Batch"]
-    B["image1 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make Image Batch · 接线图](art/node-154.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -111,15 +79,7 @@ flowchart LR
 
 工作流标识 `ImpactMakeImageList`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Make Image List"]
-    B["image1 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make Image List · 接线图](art/node-155.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,15 +92,7 @@ flowchart LR
 
 工作流标识 `ImpactMakeAnyList`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Make List (Any)"]
-    B["value1 · *"] -->|可选| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make List (Any) · 接线图](art/node-156.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -153,15 +105,7 @@ flowchart LR
 
 工作流标识 `ImpactMakeMaskBatch`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Make Mask Batch"]
-    B["mask1 · MASK"] -->|可选| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make Mask Batch · 接线图](art/node-157.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,15 +118,7 @@ flowchart LR
 
 工作流标识 `ImpactMakeMaskList`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Make Mask List"]
-    A["mask1 · MASK"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make Mask List · 接线图](art/node-158.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -195,17 +131,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSPicker`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Picker (SEGS)"]
-    A["picks · STRING<br/>segs · SEGS"] -->|必填| N
-    B["fallback_image_opt · IMAGE"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Picker (SEGS) · 接线图](art/node-159.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -220,17 +146,7 @@ flowchart LR
 
 工作流标识 `PreviewBridge`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Preview Bridge (Image)"]
-    A["images · IMAGE<br/>image · STRING"] -->|必填| N
-    B["block · BOOLEAN<br/>restore_mask · COMBO"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Preview Bridge (Image) · 接线图](art/node-160.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

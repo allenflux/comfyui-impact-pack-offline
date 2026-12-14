@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-08.md)　·　[下一页](ports-10.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `EditBasicPipe`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["Edit BasicPipe"]
-    A["basic_pipe · BASIC_PIPE"] -->|必填| N
-    B["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>positive · CONDITIONING<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["basic_pipe · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Edit BasicPipe · 接线图](art/node-081.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,17 +39,7 @@ flowchart LR
 
 工作流标识 `EditDetailerPipe`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["Edit DetailerPipe"]
-    A["detailer_pipe · DETAILER_PIPE<br/>wildcard · STRING<br/>Select to add LoRA · COMBO<br/>Select to add Wildcard · COMBO"] -->|必填| N
-    B["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>positive · CONDITIONING<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["detailer_pipe · DETAILER_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Edit DetailerPipe · 接线图](art/node-082.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,17 +64,7 @@ flowchart LR
 
 工作流标识 `EditDetailerPipeSDXL`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["Edit DetailerPipe (SDXL)"]
-    A["detailer_pipe · DETAILER_PIPE<br/>wildcard · STRING<br/>Select to add LoRA · COMBO<br/>Select to add Wildcard · COMBO"] -->|必填| N
-    B["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>positive · CONDITIONING<br/>另有 9 项"] -->|可选| N
-    N -->|输出| Z["detailer_pipe · DETAILER_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Edit DetailerPipe (SDXL) · 接线图](art/node-083.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,15 +93,7 @@ flowchart LR
 
 工作流标识 `FromBasicPipe`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["FromBasicPipe"]
-    A["basic_pipe · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>positive · CONDITIONING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FromBasicPipe · 接线图](art/node-084.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,15 +110,7 @@ flowchart LR
 
 工作流标识 `FromBasicPipe_v2`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["FromBasicPipe_v2"]
-    A["basic_pipe · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["basic_pipe · BASIC_PIPE<br/>model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FromBasicPipe_v2 · 接线图](art/node-085.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,15 +128,7 @@ flowchart LR
 
 工作流标识 `FromDetailerPipeSDXL`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["FromDetailer (SDXL/pipe)"]
-    A["detailer_pipe · DETAILER_PIPE"] -->|必填| N
-    N -->|输出| Z["detailer_pipe · DETAILER_PIPE<br/>model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>另有 10 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FromDetailer (SDXL/pipe) · 接线图](art/node-086.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +154,7 @@ flowchart LR
 
 工作流标识 `FromDetailerPipe`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["FromDetailerPipe"]
-    A["detailer_pipe · DETAILER_PIPE"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>positive · CONDITIONING<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FromDetailerPipe · 接线图](art/node-087.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,15 +175,7 @@ flowchart LR
 
 工作流标识 `FromDetailerPipe_v2`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["FromDetailerPipe_v2"]
-    A["detailer_pipe · DETAILER_PIPE"] -->|必填| N
-    N -->|输出| Z["detailer_pipe · DETAILER_PIPE<br/>model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>另有 6 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FromDetailerPipe_v2 · 接线图](art/node-088.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -267,15 +197,7 @@ flowchart LR
 
 工作流标识 `ToBasicPipe`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["ToBasicPipe"]
-    A["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>positive · CONDITIONING<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["basic_pipe · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ToBasicPipe · 接线图](art/node-089.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -292,17 +214,7 @@ flowchart LR
 
 工作流标识 `ToDetailerPipe`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["ToDetailerPipe"]
-    A["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>positive · CONDITIONING<br/>另有 5 项"] -->|必填| N
-    B["sam_model_opt · SAM_MODEL<br/>segm_detector_opt · SEGM_DETECTOR<br/>detailer_hook · DETAILER_HOOK"] -->|可选| N
-    N -->|输出| Z["detailer_pipe · DETAILER_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ToDetailerPipe · 接线图](art/node-090.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

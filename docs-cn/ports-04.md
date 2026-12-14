@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `ImpactSimpleDetectorSEGS_for_AD`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["Simple Detector for Video (SEGS)"]
-    A["bbox_detector · BBOX_DETECTOR<br/>image_frames · IMAGE<br/>bbox_threshold · FLOAT<br/>bbox_dilation · INT<br/>另有 6 项"] -->|必填| N
-    B["masking_mode · COMBO<br/>segs_pivot · COMBO<br/>sam_model_opt · SAM_MODEL<br/>segm_detector_opt · SEGM_DETECTOR"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Simple Detector for Video (SEGS) · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -57,15 +47,7 @@ flowchart LR
 
 工作流标识 `ImpactHFTransformersClassifierProvider`　·　菜单 `ImpactPack/HuggingFace`
 
-```mermaid
-flowchart LR
-    N["HF Transformers Classifier Provider"]
-    A["preset_repo_id · COMBO<br/>manual_repo_id · STRING<br/>device_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["TRANSFORMERS_CLASSIFIER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![HF Transformers Classifier Provider · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -80,17 +62,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSClassify`　·　菜单 `ImpactPack/HuggingFace`
 
-```mermaid
-flowchart LR
-    N["SEGS Classify"]
-    A["classifier · TRANSFORMERS_CLASSIFIER<br/>segs · SEGS<br/>preset_expr · COMBO<br/>manual_expr · STRING"] -->|必填| N
-    B["ref_image_opt · IMAGE"] -->|可选| N
-    N -->|输出| Z["filtered_SEGS · SEGS<br/>remained_SEGS · SEGS<br/>detected_labels · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Classify · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,15 +81,7 @@ flowchart LR
 
 工作流标识 `ImpactControlBridge`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["Control Bridge"]
-    A["value · *<br/>mode · BOOLEAN<br/>behavior · COMBO"] -->|必填| N
-    N -->|输出| Z["value · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Control Bridge · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -134,15 +98,7 @@ flowchart LR
 
 工作流标识 `ImpactBoolean`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactBoolean"]
-    A["value · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactBoolean · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +111,7 @@ flowchart LR
 
 工作流标识 `ImpactCompare`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactCompare"]
-    A["cmp · COMBO<br/>a · *<br/>b · *"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactCompare · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +126,7 @@ flowchart LR
 
 工作流标识 `ImpactConditionalBranch`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactConditionalBranch"]
-    A["cond · BOOLEAN<br/>tt_value · *<br/>ff_value · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactConditionalBranch · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,17 +141,7 @@ flowchart LR
 
 工作流标识 `ImpactConditionalBranchSelMode`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactConditionalBranchSelMode"]
-    A["cond · BOOLEAN"] -->|必填| N
-    B["tt_value · *<br/>ff_value · *"] -->|可选| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactConditionalBranchSelMode · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +156,7 @@ flowchart LR
 
 工作流标识 `ImpactConditionalStopIteration`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactConditionalStopIteration"]
-    A["cond · BOOLEAN"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactConditionalStopIteration · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -248,15 +170,7 @@ flowchart LR
 
 工作流标识 `ImpactConvertDataType`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactConvertDataType"]
-    A["value · *"] -->|必填| N
-    N -->|输出| Z["STRING<br/>FLOAT<br/>INT<br/>BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactConvertDataType · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

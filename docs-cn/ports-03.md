@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `BboxDetectorCombined_v2`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["BBOX Detector (combined)"]
-    A["bbox_detector · BBOX_DETECTOR<br/>image · IMAGE<br/>threshold · FLOAT<br/>dilation · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BBOX Detector (combined) · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,17 +37,7 @@ flowchart LR
 
 工作流标识 `BboxDetectorSEGS`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["BBOX Detector (SEGS)"]
-    A["bbox_detector · BBOX_DETECTOR<br/>image · IMAGE<br/>threshold · FLOAT<br/>dilation · INT<br/>另有 3 项"] -->|必填| N
-    B["detailer_hook · DETAILER_HOOK"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BBOX Detector (SEGS) · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,17 +57,7 @@ flowchart LR
 
 工作流标识 `ONNXDetectorSEGS`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["ONNX Detector (SEGS/legacy) - use BBOXDetector"]
-    A["bbox_detector · BBOX_DETECTOR<br/>image · IMAGE<br/>threshold · FLOAT<br/>dilation · INT<br/>另有 3 项"] -->|必填| N
-    B["detailer_hook · DETAILER_HOOK"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ONNX Detector (SEGS/legacy) - use BBOXDetector · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,15 +77,7 @@ flowchart LR
 
 工作流标识 `ImpactSAM2VideoDetectorSEGS`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["SAM2 Video Detector (SEGS)"]
-    A["image_frames · IMAGE<br/>bbox_detector · BBOX_DETECTOR<br/>sam2_model · SAM_MODEL<br/>bbox_threshold · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SAM2 Video Detector (SEGS) · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,15 +96,7 @@ flowchart LR
 
 工作流标识 `SAMDetectorCombined`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["SAMDetector (combined)"]
-    A["sam_model · SAM_MODEL<br/>segs · SEGS<br/>image · IMAGE<br/>detection_hint · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SAMDetector (combined) · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +117,7 @@ flowchart LR
 
 工作流标识 `SAMDetectorSegmented`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["SAMDetector (segmented)"]
-    A["sam_model · SAM_MODEL<br/>segs · SEGS<br/>image · IMAGE<br/>detection_hint · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["combined_mask · MASK<br/>batch_masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SAMDetector (segmented) · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -191,15 +139,7 @@ flowchart LR
 
 工作流标识 `SegmDetectorCombined_v2`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["SEGM Detector (combined)"]
-    A["segm_detector · SEGM_DETECTOR<br/>image · IMAGE<br/>threshold · FLOAT<br/>dilation · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGM Detector (combined) · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -215,17 +155,7 @@ flowchart LR
 
 工作流标识 `SegmDetectorSEGS`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["SEGM Detector (SEGS)"]
-    A["segm_detector · SEGM_DETECTOR<br/>image · IMAGE<br/>threshold · FLOAT<br/>dilation · INT<br/>另有 3 项"] -->|必填| N
-    B["detailer_hook · DETAILER_HOOK"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGM Detector (SEGS) · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,17 +175,7 @@ flowchart LR
 
 工作流标识 `ImpactSimpleDetectorSEGS`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["Simple Detector (SEGS)"]
-    A["bbox_detector · BBOX_DETECTOR<br/>image · IMAGE<br/>bbox_threshold · FLOAT<br/>bbox_dilation · INT<br/>另有 6 项"] -->|必填| N
-    B["post_dilation · INT<br/>sam_model_opt · SAM_MODEL<br/>segm_detector_opt · SEGM_DETECTOR"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Simple Detector (SEGS) · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -280,17 +200,7 @@ flowchart LR
 
 工作流标识 `ImpactSimpleDetectorSEGSPipe`　·　菜单 `ImpactPack/Detector`
 
-```mermaid
-flowchart LR
-    N["Simple Detector (SEGS/pipe)"]
-    A["detailer_pipe · DETAILER_PIPE<br/>image · IMAGE<br/>bbox_threshold · FLOAT<br/>bbox_dilation · INT<br/>另有 6 项"] -->|必填| N
-    B["post_dilation · INT"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Simple Detector (SEGS/pipe) · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

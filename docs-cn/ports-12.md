@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-11.md)　·　[下一页](ports-13.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `NoiseInjectionHookProvider`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["NoiseInjectionHookProvider"]
-    A["schedule_for_iteration · COMBO<br/>source · COMBO<br/>seed · INT<br/>start_strength · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["PK_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NoiseInjectionHookProvider · 接线图](art/node-111.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +38,7 @@ flowchart LR
 
 工作流标识 `PixelKSampleHookCombine`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["PixelKSampleHookCombine"]
-    A["hook1 · PK_HOOK<br/>hook2 · PK_HOOK"] -->|必填| N
-    N -->|输出| Z["PK_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixelKSampleHookCombine · 接线图](art/node-112.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -68,17 +52,7 @@ flowchart LR
 
 工作流标识 `PixelKSampleUpscalerProvider`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["PixelKSampleUpscalerProvider"]
-    A["scale_method · COMBO<br/>model · MODEL<br/>vae · VAE<br/>seed · INT<br/>另有 9 项"] -->|必填| N
-    B["upscale_model_opt · UPSCALE_MODEL<br/>pk_hook_opt · PK_HOOK<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["UPSCALER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixelKSampleUpscalerProvider · 接线图](art/node-113.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -106,17 +80,7 @@ flowchart LR
 
 工作流标识 `PixelKSampleUpscalerProviderPipe`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["PixelKSampleUpscalerProviderPipe"]
-    A["scale_method · COMBO<br/>seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>另有 6 项"] -->|必填| N
-    B["upscale_model_opt · UPSCALE_MODEL<br/>pk_hook_opt · PK_HOOK<br/>scheduler_func_opt · SCHEDULER_FUNC<br/>tile_cnet_opt · CONTROL_NET<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["UPSCALER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixelKSampleUpscalerProviderPipe · 接线图](art/node-114.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -143,17 +107,7 @@ flowchart LR
 
 工作流标识 `PixelTiledKSampleUpscalerProvider`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["PixelTiledKSampleUpscalerProvider"]
-    A["scale_method · COMBO<br/>model · MODEL<br/>vae · VAE<br/>seed · INT<br/>另有 10 项"] -->|必填| N
-    B["upscale_model_opt · UPSCALE_MODEL<br/>pk_hook_opt · PK_HOOK<br/>tile_cnet_opt · CONTROL_NET<br/>tile_cnet_strength · FLOAT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["UPSCALER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixelTiledKSampleUpscalerProvider · 接线图](art/node-115.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -184,17 +138,7 @@ flowchart LR
 
 工作流标识 `PixelTiledKSampleUpscalerProviderPipe`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["PixelTiledKSampleUpscalerProviderPipe"]
-    A["scale_method · COMBO<br/>seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>另有 7 项"] -->|必填| N
-    B["upscale_model_opt · UPSCALE_MODEL<br/>pk_hook_opt · PK_HOOK<br/>tile_cnet_opt · CONTROL_NET<br/>tile_cnet_strength · FLOAT"] -->|可选| N
-    N -->|输出| Z["UPSCALER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixelTiledKSampleUpscalerProviderPipe · 接线图](art/node-116.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,15 +165,7 @@ flowchart LR
 
 工作流标识 `StepsScheduleHookProvider`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["StepsScheduleHookProvider"]
-    A["schedule_for_iteration · COMBO<br/>target_steps · INT"] -->|必填| N
-    N -->|输出| Z["PK_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![StepsScheduleHookProvider · 接线图](art/node-117.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -243,17 +179,7 @@ flowchart LR
 
 工作流标识 `TwoSamplersForMaskUpscalerProvider`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["TwoSamplersForMask Upscaler Provider"]
-    A["scale_method · COMBO<br/>full_sample_schedule · COMBO<br/>use_tiled_vae · BOOLEAN<br/>base_sampler · KSAMPLER<br/>另有 4 项"] -->|必填| N
-    B["full_sampler_opt · KSAMPLER<br/>upscale_model_opt · UPSCALE_MODEL<br/>pk_hook_base_opt · PK_HOOK<br/>pk_hook_mask_opt · PK_HOOK<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["UPSCALER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TwoSamplersForMask Upscaler Provider · 接线图](art/node-118.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -278,17 +204,7 @@ flowchart LR
 
 工作流标识 `TwoSamplersForMaskUpscalerProviderPipe`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["TwoSamplersForMask Upscaler Provider (pipe)"]
-    A["scale_method · COMBO<br/>full_sample_schedule · COMBO<br/>use_tiled_vae · BOOLEAN<br/>base_sampler · KSAMPLER<br/>另有 4 项"] -->|必填| N
-    B["full_sampler_opt · KSAMPLER<br/>upscale_model_opt · UPSCALE_MODEL<br/>pk_hook_base_opt · PK_HOOK<br/>pk_hook_mask_opt · PK_HOOK<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["UPSCALER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TwoSamplersForMask Upscaler Provider (pipe) · 接线图](art/node-119.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -313,15 +229,7 @@ flowchart LR
 
 工作流标识 `UnsamplerHookProvider`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["UnsamplerHookProvider"]
-    A["model · MODEL<br/>steps · INT<br/>start_end_at_step · INT<br/>end_end_at_step · INT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["PK_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![UnsamplerHookProvider · 接线图](art/node-120.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-17.md)　·　[下一页](ports-19.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ImpactSEGSLabelFilter`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS Filter (label)"]
-    A["segs · SEGS<br/>preset · COMBO<br/>labels · STRING"] -->|必填| N
-    N -->|输出| Z["filtered_SEGS · SEGS<br/>remained_SEGS · SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Filter (label) · 接线图](art/node-171.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +37,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSNMSFilter`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS Filter (non max suppression)"]
-    A["segs · SEGS<br/>iou_threshold · FLOAT"] -->|必填| N
-    N -->|输出| Z["filtered_SEGS · SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Filter (non max suppression) · 接线图](art/node-172.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSOrderedFilter`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS Filter (ordered)"]
-    A["segs · SEGS<br/>target · COMBO<br/>order · BOOLEAN<br/>take_start · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["filtered_SEGS · SEGS<br/>remained_SEGS · SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Filter (ordered) · 接线图](art/node-173.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,15 +69,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSRangeFilter`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS Filter (range)"]
-    A["segs · SEGS<br/>target · COMBO<br/>mode · BOOLEAN<br/>min_value · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["filtered_SEGS · SEGS<br/>remained_SEGS · SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Filter (range) · 接线图](art/node-174.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,15 +87,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSMerge`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS Merge"]
-    A["segs · SEGS"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Merge · 接线图](art/node-175.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,15 +100,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSToMaskBatch`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS to Mask Batch"]
-    A["segs · SEGS"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS to Mask Batch · 接线图](art/node-176.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +113,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSToMaskList`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS to Mask List"]
-    A["segs · SEGS"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS to Mask List · 接线图](art/node-177.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +126,7 @@ flowchart LR
 
 工作流标识 `SEGSLabelFilterDetailerHookProvider`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGSLabelFilterDetailerHookProvider"]
-    A["segs · SEGS<br/>preset · COMBO<br/>labels · STRING"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGSLabelFilterDetailerHookProvider · 接线图](art/node-178.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +141,7 @@ flowchart LR
 
 工作流标识 `SEGSOrderedFilterDetailerHookProvider`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGSOrderedFilterDetailerHookProvider"]
-    A["target · COMBO<br/>order · BOOLEAN<br/>take_start · INT<br/>take_count · INT"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGSOrderedFilterDetailerHookProvider · 接线图](art/node-179.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,17 +157,7 @@ flowchart LR
 
 工作流标识 `SEGSPreview`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGSPreview"]
-    A["segs · SEGS<br/>alpha_mode · BOOLEAN<br/>min_alpha · FLOAT"] -->|必填| N
-    B["fallback_image_opt · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGSPreview · 接线图](art/node-180.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

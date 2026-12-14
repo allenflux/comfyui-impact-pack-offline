@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-12.md)　·　[下一页](ports-14.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `SEGSUpscaler`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["Upscaler (SEGS)"]
-    A["image · IMAGE<br/>segs · SEGS<br/>model · MODEL<br/>clip · CLIP<br/>另有 16 项"] -->|必填| N
-    B["upscale_model_opt · UPSCALE_MODEL<br/>upscaler_hook_opt · UPSCALER_HOOK<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Upscaler (SEGS) · 接线图](art/node-121.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,17 +56,7 @@ flowchart LR
 
 工作流标识 `SEGSUpscalerPipe`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["Upscaler (SEGS/pipe)"]
-    A["image · IMAGE<br/>segs · SEGS<br/>basic_pipe · BASIC_PIPE<br/>rescale_factor · FLOAT<br/>另有 12 项"] -->|必填| N
-    B["upscale_model_opt · UPSCALE_MODEL<br/>upscaler_hook_opt · UPSCALER_HOOK<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Upscaler (SEGS/pipe) · 接线图](art/node-122.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +87,7 @@ flowchart LR
 
 工作流标识 `ImpactAssembleSEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Assemble (SEGS)"]
-    A["seg_header · SEGS_HEADER<br/>seg_elt · SEG_ELT"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Assemble (SEGS) · 接线图](art/node-123.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -129,15 +101,7 @@ flowchart LR
 
 工作流标识 `BlackPatchRetryHookProvider`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["BlackPatchRetryHookProvider"]
-    A["mean_thresh · INT<br/>var_thresh · INT"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BlackPatchRetryHookProvider · 接线图](art/node-124.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,15 +115,7 @@ flowchart LR
 
 工作流标识 `CLIPSegDetectorProvider`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["CLIPSegDetectorProvider"]
-    A["text · STRING<br/>blur · FLOAT<br/>threshold · FLOAT<br/>dilation_factor · INT"] -->|必填| N
-    N -->|输出| Z["BBOX_DETECTOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CLIPSegDetectorProvider · 接线图](art/node-125.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,15 +131,7 @@ flowchart LR
 
 工作流标识 `ImpactCombineConditionings`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Combine Conditionings"]
-    A["conditioning1 · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Combine Conditionings · 接线图](art/node-126.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -196,15 +144,7 @@ flowchart LR
 
 工作流标识 `ImpactConcatConditionings`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Concat Conditionings"]
-    A["conditioning1 · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Concat Conditionings · 接线图](art/node-127.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -217,17 +157,7 @@ flowchart LR
 
 工作流标识 `ImpactControlNetApplyAdvancedSEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["ControlNetApply (SEGS)"]
-    A["segs · SEGS<br/>control_net · CONTROL_NET<br/>strength · FLOAT<br/>start_percent · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["segs_preprocessor · SEGS_PREPROCESSOR<br/>control_image · IMAGE<br/>vae · VAE"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNetApply (SEGS) · 接线图](art/node-128.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -247,17 +177,7 @@ flowchart LR
 
 工作流标识 `ImpactControlNetApplySEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["ControlNetApply (SEGS) - DEPRECATED"]
-    A["segs · SEGS<br/>control_net · CONTROL_NET<br/>strength · FLOAT"] -->|必填| N
-    B["segs_preprocessor · SEGS_PREPROCESSOR<br/>control_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNetApply (SEGS) - DEPRECATED · 接线图](art/node-129.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -274,15 +194,7 @@ flowchart LR
 
 工作流标识 `ImpactCount_Elts_in_SEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Count Elts in SEGS"]
-    A["segs · SEGS"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Count Elts in SEGS · 接线图](art/node-130.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

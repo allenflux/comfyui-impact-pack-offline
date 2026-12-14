@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-10.md)　·　[下一页](ports-12.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `TwoAdvancedSamplersForMask`　·　菜单 `ImpactPack/Sampler`
 
-```mermaid
-flowchart LR
-    N["TwoAdvancedSamplersForMask"]
-    A["seed · INT<br/>steps · INT<br/>denoise · FLOAT<br/>samples · LATENT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TwoAdvancedSamplersForMask · 接线图](art/node-101.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,15 +41,7 @@ flowchart LR
 
 工作流标识 `TwoSamplersForMask`　·　菜单 `ImpactPack/Sampler`
 
-```mermaid
-flowchart LR
-    N["TwoSamplersForMask"]
-    A["latent_image · LATENT<br/>base_sampler · KSAMPLER<br/>mask_sampler · KSAMPLER<br/>mask · MASK"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TwoSamplersForMask · 接线图](art/node-102.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,17 +57,7 @@ flowchart LR
 
 工作流标识 `FaceDetailer`　·　菜单 `ImpactPack/Simple`
 
-```mermaid
-flowchart LR
-    N["FaceDetailer"]
-    A["image · IMAGE<br/>model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>另有 27 项"] -->|必填| N
-    B["sam_model_opt · SAM_MODEL<br/>segm_detector_opt · SEGM_DETECTOR<br/>detailer_hook · DETAILER_HOOK<br/>inpaint_model · BOOLEAN<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>cropped_refined · IMAGE<br/>cropped_enhanced_alpha · IMAGE<br/>mask · MASK<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FaceDetailer · 接线图](art/node-103.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -139,17 +113,7 @@ flowchart LR
 
 工作流标识 `FaceDetailerPipe`　·　菜单 `ImpactPack/Simple`
 
-```mermaid
-flowchart LR
-    N["FaceDetailer (pipe)"]
-    A["image · IMAGE<br/>detailer_pipe · DETAILER_PIPE<br/>guide_size · FLOAT<br/>guide_size_for · BOOLEAN<br/>另有 22 项"] -->|必填| N
-    B["inpaint_model · BOOLEAN<br/>noise_mask_feather · INT<br/>scheduler_func_opt · SCHEDULER_FUNC<br/>tiled_encode · BOOLEAN<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>cropped_refined · IMAGE<br/>cropped_enhanced_alpha · IMAGE<br/>mask · MASK<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FaceDetailer (pipe) · 接线图](art/node-104.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,15 +161,7 @@ flowchart LR
 
 工作流标识 `CfgScheduleHookProvider`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["CfgScheduleHookProvider"]
-    A["schedule_for_iteration · COMBO<br/>target_cfg · FLOAT"] -->|必填| N
-    N -->|输出| Z["PK_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CfgScheduleHookProvider · 接线图](art/node-105.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -219,15 +175,7 @@ flowchart LR
 
 工作流标识 `DenoiseScheduleHookProvider`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["DenoiseScheduleHookProvider"]
-    A["schedule_for_iteration · COMBO<br/>target_denoise · FLOAT"] -->|必填| N
-    N -->|输出| Z["PK_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DenoiseScheduleHookProvider · 接线图](art/node-106.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -241,15 +189,7 @@ flowchart LR
 
 工作流标识 `DetailerHookCombine`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["DetailerHookCombine"]
-    A["hook1 · DETAILER_HOOK<br/>hook2 · DETAILER_HOOK"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DetailerHookCombine · 接线图](art/node-107.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -263,15 +203,7 @@ flowchart LR
 
 工作流标识 `IterativeImageUpscale`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["Iterative Upscale (Image)"]
-    A["pixels · IMAGE<br/>upscale_factor · FLOAT<br/>steps · INT<br/>temp_prefix · STRING<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Iterative Upscale (Image) · 接线图](art/node-108.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -291,15 +223,7 @@ flowchart LR
 
 工作流标识 `IterativeLatentUpscale`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["Iterative Upscale (Latent/on Pixel Space)"]
-    A["samples · LATENT<br/>upscale_factor · FLOAT<br/>steps · INT<br/>temp_prefix · STRING<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["latent · LATENT<br/>vae · VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Iterative Upscale (Latent/on Pixel Space) · 接线图](art/node-109.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -319,17 +243,7 @@ flowchart LR
 
 工作流标识 `LatentPixelScale`　·　菜单 `ImpactPack/Upscale`
 
-```mermaid
-flowchart LR
-    N["Latent Scale (on Pixel Space)"]
-    A["samples · LATENT<br/>scale_method · COMBO<br/>scale_factor · FLOAT<br/>vae · VAE<br/>另有 1 项"] -->|必填| N
-    B["upscale_model_opt · UPSCALE_MODEL"] -->|可选| N
-    N -->|输出| Z["LATENT<br/>IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Scale (on Pixel Space) · 接线图](art/node-110.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

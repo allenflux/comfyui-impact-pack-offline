@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-14.md)　·　[下一页](ports-16.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ImpactGaussianBlurMask`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Gaussian Blur Mask"]
-    A["mask · MASK<br/>kernel_size · INT<br/>sigma · FLOAT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Gaussian Blur Mask · 接线图](art/node-141.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `ImpactGaussianBlurMaskInSEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Gaussian Blur Mask (SEGS)"]
-    A["segs · SEGS<br/>kernel_size · INT<br/>sigma · FLOAT"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Gaussian Blur Mask (SEGS) · 接线图](art/node-142.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `ImpactImageBatchToImageList`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Image Batch to Image List"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Batch to Image List · 接线图](art/node-143.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +64,7 @@ flowchart LR
 
 工作流标识 `ImageReceiver`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Image Receiver"]
-    A["image · COMBO<br/>link_id · INT<br/>save_to_workflow · BOOLEAN<br/>image_data · STRING<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Receiver · 接线图](art/node-144.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,15 +82,7 @@ flowchart LR
 
 工作流标识 `ImageSender`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Image Sender"]
-    A["images · IMAGE<br/>filename_prefix · STRING<br/>link_id · INT"] -->|必填| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Sender · 接线图](art/node-145.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -139,15 +99,7 @@ flowchart LR
 
 工作流标识 `ImpactSchedulerAdapter`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Impact Scheduler Adapter"]
-    A["scheduler · COMBO<br/>extra_scheduler · COMBO"] -->|必填| N
-    N -->|输出| Z["scheduler · COMBO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Impact Scheduler Adapter · 接线图](art/node-146.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +113,7 @@ flowchart LR
 
 工作流标识 `ImpactControlNetClearSEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["ImpactControlNetClearSEGS"]
-    A["segs · SEGS"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactControlNetClearSEGS · 接线图](art/node-147.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,17 +126,7 @@ flowchart LR
 
 工作流标识 `ImpactInversedSwitch`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Inversed Switch (Any)"]
-    A["select · INT<br/>input · *"] -->|必填| N
-    B["sel_mode · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Inversed Switch (Any) · 接线图](art/node-148.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -207,17 +141,7 @@ flowchart LR
 
 工作流标识 `ImpactIPAdapterApplySEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["IPAdapterApply (SEGS)"]
-    A["segs · SEGS<br/>ipadapter_pipe · IPADAPTER_PIPE<br/>weight · FLOAT<br/>noise · FLOAT<br/>另有 8 项"] -->|必填| N
-    B["combine_embeds · COMBO<br/>neg_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapterApply (SEGS) · 接线图](art/node-149.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -243,15 +167,7 @@ flowchart LR
 
 工作流标识 `LamaRemoverDetailerHookProvider`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["LamaRemoverDetailerHookProvider"]
-    A["mask_threshold · INT<br/>gaussblur_radius · INT<br/>skip_sampling · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LamaRemoverDetailerHookProvider · 接线图](art/node-150.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

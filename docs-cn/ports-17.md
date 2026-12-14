@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-16.md)　·　[下一页](ports-18.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `PreviewBridgeLatent`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Preview Bridge (Latent)"]
-    A["latent · LATENT<br/>image · STRING<br/>preview_method · COMBO"] -->|必填| N
-    B["vae_opt · VAE<br/>block · BOOLEAN<br/>restore_mask · COMBO"] -->|可选| N
-    N -->|输出| Z["LATENT<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Preview Bridge (Latent) · 接线图](art/node-161.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -52,15 +42,7 @@ flowchart LR
 
 工作流标识 `PreviewDetailerHookProvider`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["PreviewDetailerHookProvider"]
-    A["quality · INT"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK<br/>UPSCALER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PreviewDetailerHookProvider · 接线图](art/node-162.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,17 +56,7 @@ flowchart LR
 
 工作流标识 `ReencodeLatent`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Reencode Latent"]
-    A["samples · LATENT<br/>tile_mode · COMBO<br/>input_vae · VAE<br/>output_vae · VAE<br/>另有 1 项"] -->|必填| N
-    B["overlap · INT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Reencode Latent · 接线图](art/node-163.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -102,15 +74,7 @@ flowchart LR
 
 工作流标识 `ReencodeLatentPipe`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Reencode Latent (pipe)"]
-    A["samples · LATENT<br/>tile_mode · COMBO<br/>input_basic_pipe · BASIC_PIPE<br/>output_basic_pipe · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Reencode Latent (pipe) · 接线图](art/node-164.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,15 +90,7 @@ flowchart LR
 
 工作流标识 `RemoveImageFromSEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Remove Image from SEGS"]
-    A["segs · SEGS"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remove Image from SEGS · 接线图](art/node-165.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -147,15 +103,7 @@ flowchart LR
 
 工作流标识 `RemoveNoiseMask`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Remove Noise Mask"]
-    A["samples · LATENT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remove Noise Mask · 接线图](art/node-166.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +116,7 @@ flowchart LR
 
 工作流标识 `ImpactScaleBy_BBOX_SEG_ELT`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["ScaleBy BBOX (SEG_ELT)"]
-    A["seg · SEG_ELT<br/>scale_by · FLOAT"] -->|必填| N
-    N -->|输出| Z["SEG_ELT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ScaleBy BBOX (SEG_ELT) · 接线图](art/node-167.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -190,15 +130,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSLabelAssign`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS Assign (label)"]
-    A["segs · SEGS<br/>labels · STRING"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Assign (label) · 接线图](art/node-168.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,15 +144,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSConcat`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS Concat"]
-    A["segs1 · SEGS"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Concat · 接线图](art/node-169.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,15 +157,7 @@ flowchart LR
 
 工作流标识 `ImpactSEGSIntersectionFilter`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["SEGS Filter (intersection)"]
-    A["segs1 · SEGS<br/>segs2 · SEGS<br/>ioa_threshold · FLOAT"] -->|必填| N
-    N -->|输出| Z["filtered_SEGS · SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS Filter (intersection) · 接线图](art/node-170.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

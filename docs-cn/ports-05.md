@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ImpactFloat`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactFloat"]
-    A["value · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactFloat · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `ImpactIfNone`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactIfNone"]
-    B["signal · *<br/>any_input · *"] -->|可选| N
-    N -->|输出| Z["signal_opt · *<br/>bool · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactIfNone · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `ImpactInt`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactInt"]
-    A["value · INT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactInt · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -86,15 +62,7 @@ flowchart LR
 
 工作流标识 `ImpactLogicalOperators`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactLogicalOperators"]
-    A["operator · COMBO<br/>bool_a · BOOLEAN<br/>bool_b · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactLogicalOperators · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,15 +77,7 @@ flowchart LR
 
 工作流标识 `ImpactNeg`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactNeg"]
-    A["value · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactNeg · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -130,15 +90,7 @@ flowchart LR
 
 工作流标识 `ImpactValueReceiver`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactValueReceiver"]
-    A["typ · COMBO<br/>value · STRING<br/>link_id · INT"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactValueReceiver · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -153,17 +105,7 @@ flowchart LR
 
 工作流标识 `ImpactValueSender`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["ImpactValueSender"]
-    A["value · *<br/>link_id · INT"] -->|必填| N
-    B["signal_opt · *"] -->|可选| N
-    N -->|输出| Z["signal · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactValueSender · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +122,7 @@ flowchart LR
 
 工作流标识 `ImpactIsNotEmptySEGS`　·　菜单 `ImpactPack/Logic`
 
-```mermaid
-flowchart LR
-    N["SEGS isn t Empty"]
-    A["segs · SEGS"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGS isn't Empty · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,15 +135,7 @@ flowchart LR
 
 工作流标识 `ImpactImageInfo`　·　菜单 `ImpactPack/Logic/_for_test`
 
-```mermaid
-flowchart LR
-    N["ImpactImageInfo"]
-    A["value · IMAGE"] -->|必填| N
-    N -->|输出| Z["batch · INT<br/>height · INT<br/>width · INT<br/>channel · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactImageInfo · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -225,15 +151,7 @@ flowchart LR
 
 工作流标识 `ImpactLatentInfo`　·　菜单 `ImpactPack/Logic/_for_test`
 
-```mermaid
-flowchart LR
-    N["ImpactLatentInfo"]
-    A["value · LATENT"] -->|必填| N
-    N -->|输出| Z["batch · INT<br/>height · INT<br/>width · INT<br/>channel · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactLatentInfo · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

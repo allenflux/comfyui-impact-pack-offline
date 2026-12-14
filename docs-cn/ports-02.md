@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `DetailerForEachPipeForAnimateDiff`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["Detailer For Video (SEGS/pipe)"]
-    A["image_frames · IMAGE<br/>segs · SEGS<br/>guide_size · FLOAT<br/>guide_size_for · BOOLEAN<br/>另有 10 项"] -->|必填| N
-    B["detailer_hook · DETAILER_HOOK<br/>refiner_basic_pipe_opt · BASIC_PIPE<br/>noise_mask_feather · INT<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>segs · SEGS<br/>basic_pipe · BASIC_PIPE<br/>cnet_images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Detailer For Video (SEGS/pipe) · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -64,17 +54,7 @@ flowchart LR
 
 工作流标识 `DetailerForEachDebug`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["DetailerDebug (SEGS)"]
-    A["image · IMAGE<br/>segs · SEGS<br/>model · MODEL<br/>clip · CLIP<br/>另有 17 项"] -->|必填| N
-    B["detailer_hook · DETAILER_HOOK<br/>inpaint_model · BOOLEAN<br/>noise_mask_feather · INT<br/>scheduler_func_opt · SCHEDULER_FUNC<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>cropped · IMAGE<br/>cropped_refined · IMAGE<br/>cropped_refined_alpha · IMAGE<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DetailerDebug (SEGS) · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,17 +97,7 @@ flowchart LR
 
 工作流标识 `DetailerForEachDebugPipe`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["DetailerDebug (SEGS/pipe)"]
-    A["image · IMAGE<br/>segs · SEGS<br/>guide_size · FLOAT<br/>guide_size_for · BOOLEAN<br/>另有 14 项"] -->|必填| N
-    B["detailer_hook · DETAILER_HOOK<br/>refiner_basic_pipe_opt · BASIC_PIPE<br/>inpaint_model · BOOLEAN<br/>noise_mask_feather · INT<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>segs · SEGS<br/>basic_pipe · BASIC_PIPE<br/>cropped · IMAGE<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DetailerDebug (SEGS/pipe) · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -170,17 +140,7 @@ flowchart LR
 
 工作流标识 `MaskDetailerPipe`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["MaskDetailer (pipe)"]
-    A["image · IMAGE<br/>mask · MASK<br/>basic_pipe · BASIC_PIPE<br/>guide_size · FLOAT<br/>另有 15 项"] -->|必填| N
-    B["refiner_basic_pipe_opt · BASIC_PIPE<br/>detailer_hook · DETAILER_HOOK<br/>inpaint_model · BOOLEAN<br/>noise_mask_feather · INT<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>cropped_refined · IMAGE<br/>cropped_enhanced_alpha · IMAGE<br/>basic_pipe · BASIC_PIPE<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MaskDetailer (pipe) · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -222,15 +182,7 @@ flowchart LR
 
 工作流标识 `NoiseInjectionDetailerHookProvider`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["NoiseInjectionDetailerHookProvider"]
-    A["schedule_for_cycle · COMBO<br/>source · COMBO<br/>seed · INT<br/>start_strength · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NoiseInjectionDetailerHookProvider · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -247,17 +199,7 @@ flowchart LR
 
 工作流标识 `SEGSDetailer`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["SEGSDetailer"]
-    A["image · IMAGE<br/>segs · SEGS<br/>guide_size · FLOAT<br/>guide_size_for · BOOLEAN<br/>另有 13 项"] -->|必填| N
-    B["refiner_basic_pipe_opt · BASIC_PIPE<br/>inpaint_model · BOOLEAN<br/>noise_mask_feather · INT<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["segs · SEGS<br/>cnet_images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGSDetailer · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -291,17 +233,7 @@ flowchart LR
 
 工作流标识 `SEGSDetailerForAnimateDiff`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["SEGSDetailer For Video (SEGS/pipe)"]
-    A["image_frames · IMAGE<br/>segs · SEGS<br/>guide_size · FLOAT<br/>guide_size_for · BOOLEAN<br/>另有 9 项"] -->|必填| N
-    B["refiner_basic_pipe_opt · BASIC_PIPE<br/>noise_mask_feather · INT<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["segs · SEGS<br/>cnet_images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGSDetailer For Video (SEGS/pipe) · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -330,17 +262,7 @@ flowchart LR
 
 工作流标识 `SEGSPaste`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["SEGSPaste"]
-    A["image · IMAGE<br/>segs · SEGS<br/>feather · INT<br/>alpha · INT"] -->|必填| N
-    B["ref_image_opt · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SEGSPaste · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -357,15 +279,7 @@ flowchart LR
 
 工作流标识 `UnsamplerDetailerHookProvider`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["UnsamplerDetailerHookProvider"]
-    A["model · MODEL<br/>steps · INT<br/>start_end_at_step · INT<br/>end_end_at_step · INT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![UnsamplerDetailerHookProvider · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -388,15 +302,7 @@ flowchart LR
 
 工作流标识 `VariationNoiseDetailerHookProvider`　·　菜单 `ImpactPack/Detailer`
 
-```mermaid
-flowchart LR
-    N["VariationNoiseDetailerHookProvider"]
-    A["seed · INT<br/>strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["DETAILER_HOOK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VariationNoiseDetailerHookProvider · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

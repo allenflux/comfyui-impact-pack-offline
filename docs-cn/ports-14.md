@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-13.md)　·　[下一页](ports-15.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ImpactDecomposeSEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Decompose (SEGS)"]
-    A["segs · SEGS"] -->|必填| N
-    N -->|输出| Z["SEGS_HEADER<br/>SEG_ELT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Decompose (SEGS) · 接线图](art/node-131.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `ImpactDilateMask`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Dilate Mask"]
-    A["mask · MASK<br/>dilation · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Dilate Mask · 接线图](art/node-132.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `ImpactDilate_Mask_SEG_ELT`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Dilate Mask (SEG_ELT)"]
-    A["seg_elt · SEG_ELT<br/>dilation · INT"] -->|必填| N
-    N -->|输出| Z["SEG_ELT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Dilate Mask (SEG_ELT) · 接线图](art/node-133.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -87,15 +63,7 @@ flowchart LR
 
 工作流标识 `ImpactDilateMaskInSEGS`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Dilate Mask (SEGS)"]
-    A["segs · SEGS<br/>dilation · INT"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Dilate Mask (SEGS) · 接线图](art/node-134.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,17 +77,7 @@ flowchart LR
 
 工作流标识 `ImpactEdit_SEG_ELT`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Edit SEG_ELT"]
-    A["seg_elt · SEG_ELT"] -->|必填| N
-    B["cropped_image_opt · IMAGE<br/>cropped_mask_opt · MASK<br/>crop_region_opt · SEG_ELT_crop_region<br/>bbox_opt · SEG_ELT_bbox<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["SEG_ELT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Edit SEG_ELT · 接线图](art/node-135.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -139,13 +97,7 @@ flowchart LR
 
 工作流标识 `EmptySegs`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["EmptySegs"]
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![EmptySegs · 接线图](art/node-136.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,15 +109,7 @@ flowchart LR
 
 工作流标识 `ImpactExecutionOrderController`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Execution Order Controller"]
-    A["signal · *<br/>value · *"] -->|必填| N
-    N -->|输出| Z["signal · *<br/>value · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Execution Order Controller · 接线图](art/node-137.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +124,7 @@ flowchart LR
 
 工作流标识 `ImpactFrom_SEG_ELT`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["From SEG_ELT"]
-    A["seg_elt · SEG_ELT"] -->|必填| N
-    N -->|输出| Z["seg_elt · SEG_ELT<br/>cropped_image · IMAGE<br/>cropped_mask · MASK<br/>crop_region · SEG_ELT_crop_region<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![From SEG_ELT · 接线图](art/node-138.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +144,7 @@ flowchart LR
 
 工作流标识 `ImpactFrom_SEG_ELT_bbox`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["From SEG_ELT bbox"]
-    A["bbox · SEG_ELT_bbox"] -->|必填| N
-    N -->|输出| Z["left · INT<br/>top · INT<br/>right · INT<br/>bottom · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![From SEG_ELT bbox · 接线图](art/node-139.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,15 +160,7 @@ flowchart LR
 
 工作流标识 `ImpactFrom_SEG_ELT_crop_region`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["From SEG_ELT crop_region"]
-    A["crop_region · SEG_ELT_crop_region"] -->|必填| N
-    N -->|输出| Z["left · INT<br/>top · INT<br/>right · INT<br/>bottom · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![From SEG_ELT crop_region · 接线图](art/node-140.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

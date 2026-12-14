@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-09.md)　·　[下一页](ports-11.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `ToDetailerPipeSDXL`　·　菜单 `ImpactPack/Pipe`
 
-```mermaid
-flowchart LR
-    N["ToDetailerPipeSDXL"]
-    A["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>positive · CONDITIONING<br/>另有 9 项"] -->|必填| N
-    B["sam_model_opt · SAM_MODEL<br/>segm_detector_opt · SEGM_DETECTOR<br/>detailer_hook · DETAILER_HOOK"] -->|可选| N
-    N -->|输出| Z["detailer_pipe · DETAILER_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ToDetailerPipeSDXL · 接线图](art/node-091.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -59,15 +49,7 @@ flowchart LR
 
 工作流标识 `ImpactWildcardEncode`　·　菜单 `ImpactPack/Prompt`
 
-```mermaid
-flowchart LR
-    N["ImpactWildcardEncode"]
-    A["model · MODEL<br/>clip · CLIP<br/>wildcard_text · STRING<br/>populated_text · STRING<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>clip · CLIP<br/>conditioning · CONDITIONING<br/>populated_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactWildcardEncode · 接线图](art/node-092.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,15 +72,7 @@ flowchart LR
 
 工作流标识 `ImpactWildcardProcessor`　·　菜单 `ImpactPack/Prompt`
 
-```mermaid
-flowchart LR
-    N["ImpactWildcardProcessor"]
-    A["wildcard_text · STRING<br/>populated_text · STRING<br/>mode · COMBO<br/>seed · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["processed text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImpactWildcardProcessor · 接线图](art/node-093.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -115,15 +89,7 @@ flowchart LR
 
 工作流标识 `CombineRegionalPrompts`　·　菜单 `ImpactPack/Regional`
 
-```mermaid
-flowchart LR
-    N["CombineRegionalPrompts"]
-    A["regional_prompts1 · REGIONAL_PROMPTS"] -->|必填| N
-    N -->|输出| Z["REGIONAL_PROMPTS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CombineRegionalPrompts · 接线图](art/node-094.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -136,17 +102,7 @@ flowchart LR
 
 工作流标识 `RegionalPrompt`　·　菜单 `ImpactPack/Regional`
 
-```mermaid
-flowchart LR
-    N["RegionalPrompt"]
-    A["mask · MASK<br/>advanced_sampler · KSAMPLER_ADVANCED"] -->|必填| N
-    B["variation_seed · INT<br/>variation_strength · FLOAT<br/>variation_method · COMBO"] -->|可选| N
-    N -->|输出| Z["REGIONAL_PROMPTS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RegionalPrompt · 接线图](art/node-095.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -163,15 +119,7 @@ flowchart LR
 
 工作流标识 `RegionalSampler`　·　菜单 `ImpactPack/Regional`
 
-```mermaid
-flowchart LR
-    N["RegionalSampler"]
-    A["seed · INT<br/>seed_2nd · INT<br/>seed_2nd_mode · COMBO<br/>steps · INT<br/>另有 10 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RegionalSampler · 接线图](art/node-096.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,15 +145,7 @@ flowchart LR
 
 工作流标识 `RegionalSamplerAdvanced`　·　菜单 `ImpactPack/Regional`
 
-```mermaid
-flowchart LR
-    N["RegionalSamplerAdvanced"]
-    A["add_noise · BOOLEAN<br/>noise_seed · INT<br/>steps · INT<br/>start_at_step · INT<br/>另有 10 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RegionalSamplerAdvanced · 接线图](art/node-097.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -231,17 +171,7 @@ flowchart LR
 
 工作流标识 `KSamplerAdvancedProvider`　·　菜单 `ImpactPack/Sampler`
 
-```mermaid
-flowchart LR
-    N["KSamplerAdvancedProvider"]
-    A["cfg · FLOAT<br/>sampler_name · COMBO<br/>scheduler · COMBO<br/>sigma_factor · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["sampler_opt · SAMPLER<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["KSAMPLER_ADVANCED"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSamplerAdvancedProvider · 接线图](art/node-098.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,17 +190,7 @@ flowchart LR
 
 工作流标识 `KSamplerProvider`　·　菜单 `ImpactPack/Sampler`
 
-```mermaid
-flowchart LR
-    N["KSamplerProvider"]
-    A["seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>sampler_name · COMBO<br/>另有 3 项"] -->|必填| N
-    B["scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["KSAMPLER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSamplerProvider · 接线图](art/node-099.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -290,15 +210,7 @@ flowchart LR
 
 工作流标识 `TiledKSamplerProvider`　·　菜单 `ImpactPack/Sampler`
 
-```mermaid
-flowchart LR
-    N["TiledKSamplerProvider"]
-    A["seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>sampler_name · COMBO<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["KSAMPLER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TiledKSamplerProvider · 接线图](art/node-100.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

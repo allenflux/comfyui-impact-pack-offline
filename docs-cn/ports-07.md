@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MasksToMaskList`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["Mask Batch to Mask List"]
-    B["masks · MASK"] -->|可选| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Batch to Mask List · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `MaskListToMaskBatch`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["Mask List to Mask Batch"]
-    A["mask · MASK"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask List to Mask Batch · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -63,15 +47,7 @@ flowchart LR
 
 工作流标识 `MaskRectArea`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["Mask Rect Area"]
-    A["x · INT<br/>y · INT<br/>width · INT<br/>height · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Rect Area · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +64,7 @@ flowchart LR
 
 工作流标识 `MaskRectAreaAdvanced`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["Mask Rect Area (Advanced)"]
-    A["x · INT<br/>y · INT<br/>width · INT<br/>height · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Rect Area (Advanced) · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -115,15 +83,7 @@ flowchart LR
 
 工作流标识 `MaskToSEGS`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["MASK to SEGS"]
-    A["mask · MASK<br/>combined · BOOLEAN<br/>crop_factor · FLOAT<br/>bbox_fill · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MASK to SEGS · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,15 +101,7 @@ flowchart LR
 
 工作流标识 `MaskToSEGS_for_AnimateDiff`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["MASK to SEGS for Video"]
-    A["mask · MASK<br/>combined · BOOLEAN<br/>crop_factor · FLOAT<br/>bbox_fill · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MASK to SEGS for Video · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -167,15 +119,7 @@ flowchart LR
 
 工作流标识 `MediaPipeFaceMeshToSEGS`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["MediaPipe FaceMesh to SEGS"]
-    A["image · IMAGE<br/>crop_factor · FLOAT<br/>bbox_fill · BOOLEAN<br/>crop_min_size · INT<br/>另有 10 项"] -->|必填| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MediaPipe FaceMesh to SEGS · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,15 +145,7 @@ flowchart LR
 
 工作流标识 `BitwiseAndMask`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["Pixelwise(MASK   MASK)"]
-    A["mask1 · MASK<br/>mask2 · MASK"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Pixelwise(MASK & MASK) · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -223,15 +159,7 @@ flowchart LR
 
 工作流标识 `AddMask`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["Pixelwise(MASK + MASK)"]
-    A["mask1 · MASK<br/>mask2 · MASK"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Pixelwise(MASK + MASK) · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +173,7 @@ flowchart LR
 
 工作流标识 `SubtractMask`　·　菜单 `ImpactPack/Operation`
 
-```mermaid
-flowchart LR
-    N["Pixelwise(MASK - MASK)"]
-    A["mask1 · MASK<br/>mask2 · MASK"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Pixelwise(MASK - MASK) · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

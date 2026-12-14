@@ -1,25 +1,20 @@
-# Impact Pack
+<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="Impact Pack · 将画面拆成独立区域并逐一精修"></h1>
+
+<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/046-impact-add-masks.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
 
 用检测器将画面中的对象拆成可分别处理的 SEGS 区域，再按区域应用蒙版、提示词和细节修复。适合只重绘人脸或局部物体，保留周围构图。
 
-[节点索引](#catalog)　·　[示例工作流 ↗](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/046-impact-add-masks.json)　·　[打包说明](PACKAGING.md)　·　[许可协议](LICENSE.txt)　·　[原版说明](#original)
-
 ## 使用示例
 
-```mermaid
-flowchart LR
-    A["检测画面中的目标"] --> B["拆分为独立区域"] --> C["逐区设置重绘条件"] --> D["合成局部精修结果"]
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![检测画面中的目标 → 拆分为独立区域 → 逐区设置重绘条件 → 合成局部精修结果](docs-cn/art/workflow.svg)
+
+<a name="install"></a>
 
 ## 安装与定位
 
 接口参考版本 **8.28.8**　·　**197** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
 
-在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
 
 ```bash
 comfy node install comfyui-impact-pack-offline@8.28.8 --mode local --no-deps --exit-on-fail
@@ -31,7 +26,7 @@ comfy node install comfyui-impact-pack-offline@8.28.8 --mode local --no-deps --e
 
 ## 节点索引
 
-点击节点名查看接线图。蓝色表示必填项，橙色表示可选项，绿色表示输出。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
+点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
 
 | 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
 |:---|:---|---:|:---|
@@ -232,6 +227,10 @@ comfy node install comfyui-impact-pack-offline@8.28.8 --mode local --no-deps --e
 | [KSampler (Advanced/pipe)](docs-cn/ports-20.md#node-195) | `ImpactKSamplerAdvancedBasicPipe` | 11 / 1 | `BASIC_PIPE` · `LATENT` · `VAE` |
 | [KSampler (pipe)](docs-cn/ports-20.md#node-196) | `ImpactKSamplerBasicPipe` | 8 / 1 | `BASIC_PIPE` · `LATENT` · `VAE` |
 | [Negative Cond Placeholder](docs-cn/ports-20.md#node-197) | `ImpactNegativeConditioningPlaceholder` | 0 / 0 | `CONDITIONING` |
+
+## 参考资料
+
+[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE.txt)　 / 　[原版说明](#original)
 
 <a name="original"></a>
 

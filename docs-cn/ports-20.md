@@ -1,4 +1,4 @@
-# ComfyUI-Impact-Pack · 接线图册
+# Impact Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-19.md)
 
@@ -18,17 +18,7 @@
 
 工作流标识 `SEGSSwitch`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Switch (SEGS/legacy)"]
-    A["select · INT<br/>sel_mode · BOOLEAN"] -->|必填| N
-    B["input1 · *"] -->|可选| N
-    N -->|输出| Z["selected_value · *<br/>selected_label · STRING<br/>selected_index · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Switch (SEGS/legacy) · 接线图](art/node-191.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +35,7 @@ flowchart LR
 
 工作流标识 `WildcardPromptFromString`　·　菜单 `ImpactPack/Util`
 
-```mermaid
-flowchart LR
-    N["Wildcard Prompt from String"]
-    A["string · STRING<br/>delimiter · STRING<br/>prefix_all · STRING<br/>postfix_all · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["wildcard · STRING<br/>segs_labels · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Wildcard Prompt from String · 接线图](art/node-192.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -72,17 +54,7 @@ flowchart LR
 
 工作流标识 `ImpactMakeTileSEGS`　·　菜单 `ImpactPack/__for_testing`
 
-```mermaid
-flowchart LR
-    N["Make Tile SEGS"]
-    A["images · IMAGE<br/>bbox_size · INT<br/>crop_factor · FLOAT<br/>min_overlap · INT<br/>另有 3 项"] -->|必填| N
-    B["filter_in_segs_opt · SEGS<br/>filter_out_segs_opt · SEGS"] -->|可选| N
-    N -->|输出| Z["SEGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make Tile SEGS · 接线图](art/node-193.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -103,15 +75,7 @@ flowchart LR
 
 工作流标识 `GITSSchedulerFuncProvider`　·　菜单 `ImpactPack/sampling`
 
-```mermaid
-flowchart LR
-    N["GITSScheduler Func Provider"]
-    A["coeff · FLOAT<br/>denoise · FLOAT"] -->|必填| N
-    N -->|输出| Z["SCHEDULER_FUNC"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![GITSScheduler Func Provider · 接线图](art/node-194.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,17 +89,7 @@ flowchart LR
 
 工作流标识 `ImpactKSamplerAdvancedBasicPipe`　·　菜单 `ImpactPack/sampling`
 
-```mermaid
-flowchart LR
-    N["KSampler (Advanced/pipe)"]
-    A["basic_pipe · BASIC_PIPE<br/>add_noise · BOOLEAN<br/>noise_seed · INT<br/>steps · INT<br/>另有 7 项"] -->|必填| N
-    B["scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["BASIC_PIPE<br/>LATENT<br/>VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler (Advanced/pipe) · 接线图](art/node-195.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,17 +115,7 @@ flowchart LR
 
 工作流标识 `ImpactKSamplerBasicPipe`　·　菜单 `ImpactPack/sampling`
 
-```mermaid
-flowchart LR
-    N["KSampler (pipe)"]
-    A["basic_pipe · BASIC_PIPE<br/>seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>另有 4 项"] -->|必填| N
-    B["scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["BASIC_PIPE<br/>LATENT<br/>VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler (pipe) · 接线图](art/node-196.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,13 +138,7 @@ flowchart LR
 
 工作流标识 `ImpactNegativeConditioningPlaceholder`　·　菜单 `ImpactPack/sampling`
 
-```mermaid
-flowchart LR
-    N["Negative Cond Placeholder"]
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Negative Cond Placeholder · 接线图](art/node-197.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
